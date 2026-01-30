@@ -1,5 +1,46 @@
 package com.edutech.progressive.dao;
+ 
+import java.util.ArrayList;
+import java.util.List;
+ 
+import com.edutech.progressive.dto.CustomerAccountInfo;
+import com.edutech.progressive.entity.Customers;
+ 
+public class CustomerDAOImpl implements CustomerDAO {
+ 
+    @Override
+    public int addCustomer(Customers customers) {
+        return -1;
+    }
+ 
+    @Override
+    public void deleteCustomer(int customerId) {
+    }
+ 
+    // @Override
+    // public List<Customers> getAllCustomers() {
+    //    return null;
+    // }
+ 
+    @Override
+    public CustomerAccountInfo getCustomerAccountInfo(int customerId) {
+        return null;
+    }
+ 
+    @Override
+    public Customers getCustomerById(int customerId) {
+        return null;
+    }
+ 
+    @Override
+    public void updateCustomer(Customers customers) {
 
-public class CustomerDAOImpl {
+    }
 
+    @Override
+    public List<Customers> getAllCustomers() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'getAllCustomers'");
+    }
+ 
 }
